@@ -13,7 +13,7 @@ Dayanak: [Wikipedia:Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia
 
 - `references/kaliplar.md`: 45 kalıbın her biri için açıklama ve önce/sonra örneği. Bir kalıptan emin değilsen buna bak.
 - `references/turler.md`: e-posta, sosyal medya postu, video senaryosu, rapor, kısa mesaj ve ürün metni için ek kurallar. Metnin türü bunlardan biriyse yazmaya başlamadan önce ilgili bölümü oku.
-- `references/ses.md`: kullanıcının kendi yazım tarzı. Her metinde oku ve uygula. Kalıp listesiyle çelişirse kullanıcının sesi kazanır (ör. kullanıcı emoji kullanıyorsa sen de kullanırsın).
+- `references/ses.md`: kullanıcının kendi yazım tarzı (varsa) ve 2020 öncesi insan eliyle yazılmış akademik, tarihî ve edebî Türkçe metinlerden çıkarılan üslup ölçütü. Her metinde oku ve uygula. Kalıp listesiyle çelişirse kullanıcının sesi kazanır (ör. kullanıcı emoji kullanıyorsa sen de kullanırsın).
 
 ## İş akışı
 

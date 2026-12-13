@@ -16,7 +16,7 @@ skills/insan-gibi-yaz/
 └── references/
     ├── kaliplar.md          45 kalıp, her biri önce/sonra örnekli
     ├── turler.md            e-posta, sosyal medya, video senaryosu, rapor, web metni
-    └── ses.md               kullanıcının kendi yazım tarzı
+    └── ses.md               kullanıcının sesi + insan eliyle yazılmış Türkçe örneklerden üslup ölçütü
 ```
 
 ---
