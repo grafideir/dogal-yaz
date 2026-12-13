@@ -1,5 +1,5 @@
 ---
-name: insanlaştırılmış-yazım-protokolü
+name: insanlastirilmis-yazim-protokolu
 description: Kullanıcı herhangi bir metin yazmanı, taslak hazırlamanı, yeniden yazmanı veya düzeltmeni istediğinde her seferinde kullan (e-posta, mesaj, sosyal medya postu, açıklama, video senaryosu, makale, rapor, web metni; Türkçe veya İngilizce). Yapay zekâ yazısı kalıplarından ve Türkçeye özgü yapay izlerden kaçınarak doğal, insan gibi yazar; verilen metni "insanlaştırır".
 ---
 
