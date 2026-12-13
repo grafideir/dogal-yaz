@@ -24,14 +24,14 @@ tests/                       skill'li ve skill'siz karşılaştırma (bkz. tests
 ```
 
 ### claude.ai'ye kurulum
-1. [Son sürüm sayfasından](https://github.com/Klaydeir/dogal-yaz/releases/latest) `dogal-yaz.zip` dosyasını indir. Açmana gerek yok.
+1. [Son sürüm sayfasından](https://github.com/grafideir/dogal-yaz/releases/latest) `dogal-yaz.zip` dosyasını indir. Açmana gerek yok.
 2. claude.ai'de **Ayarlar → Yetenekler (Capabilities) → Skills** bölümünü aç.
 3. **Skill yükle** ile zip dosyasını seç.
 
 ### Claude Code'a kurulum
 Tüm projelerde kullanmak için:
 ```bash
-git clone https://github.com/Klaydeir/dogal-yaz.git
+git clone https://github.com/grafideir/dogal-yaz.git
 mkdir -p ~/.claude/skills
 cp -r dogal-yaz/dogal-yaz ~/.claude/skills/
 ```
@@ -53,14 +53,14 @@ Aynı 5 istek skill'li ve skill'siz yazdırıldı. Skill'siz metinlerde 6 emoji,
 Doğal Yaz ("write naturally") loads whenever you ask Claude to write: emails, social posts, video scripts, reports, web copy. It avoids 29 general and 16 Turkish-specific AI-writing patterns, applies per-genre rules, and runs a final self-check before handing over the text. It also "humanizes" text you give it. The skill's instructions are in Turkish and it works for Turkish and English writing.
 
 ### Install on claude.ai
-1. Download `dogal-yaz.zip` from the [latest release](https://github.com/Klaydeir/dogal-yaz/releases/latest). No need to unzip it.
+1. Download `dogal-yaz.zip` from the [latest release](https://github.com/grafideir/dogal-yaz/releases/latest). No need to unzip it.
 2. On claude.ai, open **Settings → Capabilities → Skills**.
 3. Choose **Upload skill** and pick the zip.
 
 ### Install in Claude Code
 For all projects:
 ```bash
-git clone https://github.com/Klaydeir/dogal-yaz.git
+git clone https://github.com/grafideir/dogal-yaz.git
 mkdir -p ~/.claude/skills
 cp -r dogal-yaz/dogal-yaz ~/.claude/skills/
 ```
