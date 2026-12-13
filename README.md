@@ -24,7 +24,7 @@ skills/insan-gibi-yaz/
 ## Türkçe
 
 ### claude.ai'ye kurulum
-1. [Releases](https://github.com/Klaydeir/grafideir-skills/releases) sayfasından `insan-gibi-yaz.zip` dosyasını indir ya da skill klasörünü kendin zip'le. Zip'in içinde doğrudan `insan-gibi-yaz/SKILL.md` ve `insan-gibi-yaz/references/` olmalı.
+1. Repoyu indir (Code → Download ZIP), `skills/insan-gibi-yaz` klasörünü ayrı bir zip yap. Zip'in içinde doğrudan `insan-gibi-yaz/SKILL.md` ve `insan-gibi-yaz/references/` olmalı.
 2. claude.ai'de **Ayarlar → Yetenekler (Capabilities) → Skills** bölümünü aç.
 3. **Skill yükle** ile zip dosyasını seç.
 
@@ -48,7 +48,7 @@ Sadece bir projede kullanmak için klasörü o projedeki `.claude/skills/` için
 ## English
 
 ### Install on claude.ai
-1. Download `insan-gibi-yaz.zip` from [Releases](https://github.com/Klaydeir/grafideir-skills/releases), or zip the skill folder yourself. It should contain `insan-gibi-yaz/SKILL.md` and `insan-gibi-yaz/references/` at its top level.
+1. Download the repo (Code → Download ZIP) and zip the `skills/insan-gibi-yaz` folder on its own. It should contain `insan-gibi-yaz/SKILL.md` and `insan-gibi-yaz/references/` at its top level.
 2. On claude.ai, open **Settings → Capabilities → Skills**.
 3. Choose **Upload skill** and pick the zip.
 
